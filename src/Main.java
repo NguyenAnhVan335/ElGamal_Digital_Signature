@@ -20,7 +20,7 @@ public class Main {
             System.err.println("Không thể khởi tạo FlatLaf. Sẽ dùng giao diện mặc định.");
         }
 */
-        // Khởi chạy chương trình
+        //
         SwingUtilities.invokeLater(() -> {
             ElGamalModel model = new ElGamalModel();
             ElGamalView view = new ElGamalView();
